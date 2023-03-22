@@ -1,30 +1,29 @@
-Regular expression support in the where clause of a query is a powerful feature of [SQLite](https://www.sqlite.org/).
+[SQLite](https://www.sqlite.org/) supports regular expressions in the `where` clause of a query. `regexp` is a reserved word as part of the language syntax but it is not quite "out of the box", as it requires a function to be hooked at run-time.
 
-It is a reserved word as part of the language syntax but it is not quite "out of the box", as it requires a function to be hooked at run-time.
+DB Browser for SQLite (DB4S) provides this hooked function using a standard regular expression engine from Qt, the GUI framework on which DB4S is built, to provide a rich Perl-like pattern matching syntax.
 
-DB Browser for SQLite (DB4S) provides this hooked function using a standard regular expression engine from Qt, the GUI framework on which DB4S is built.
-
-Assuming you have a table of products then the following query will return every product where the description ends with "Kg" or "kg".
+The following query will return every Product where the Description ends with "Kg" or "kg" (the regexp specifies either of those strings at the end, signified by the "$").
 ```sql
     select * from Products where Description regexp '(kg|Kg)$'
 ```
-You can extend this to more complex possibilities, this is just a simple example. If you get the message "no such function: regexp" this means you are either using a version of DB4S prior to 3.6, due for release in April 2015 or you have checked "Disable Regular Expression extension" on the Extensions tab of the Preferences dialog.
-
-[[images/regexp_filter_checkbox_screenshot.png]]
-
-It should be noted that the regular expression implementation used is the standard Qt regular expression engine, which is a "rich Perl-like pattern matching syntax".
-
-Unlike in other contexts where you might have used regular expressions it is not possible to pass any additional flags for case-independence, greediness etc. via the SQL statement nor via some checkboxes in the UI. Starting with DB Browser for SQLite 3.12 you can however use this modifier syntax: ```(?modifiers)pattern```, example:
-```sql
-SELECT * FROM test WHERE something REGEXP '(?i)el';
-```
-Allowed modifiers are:
+DB4S supports these modifiers as a prefix to the regexp pattern: ```(?modifiers)pattern```
 * ```i``` case insensitive
 * ```m``` multi-line mode
 * ```s``` . matches \n
-* ```U``` swap meaning of greediness modifiers
+* ```U``` swap meaning of greediness modifiers syntax 
 
+Examples:
+```sql
+SELECT * FROM test WHERE something REGEXP '(?i)el'; -- case insensitive
+```
 Useful references:
 
 * <https://www.sqlite.org/lang_expr.html#regexp> - Official SQLite documentation
 * <http://en.wikipedia.org/wiki/Regular_expression> - Handy reference and introduction
+
+**Version Notes:** 
+
+* DB Browser for SQLite supports regexp modifier syntax `(?modifiers)pattern` starting with version 3.12.
+* If you get the message "no such function: regexp" you may have checked "Disable Regular Expression extension" on the Extensions tab of the Preferences dialog, or you are using a version of DB4S prior to 3.6,(released in April 2015).
+
+[[images/regexp_filter_checkbox_screenshot.png]]
