@@ -15,22 +15,24 @@ $ git commit
 
 ## Update application version numbers (and commit + push the changes)
 
-Create a new branch in git, based upon the new release version:
+If the new release is the first one (eg v3.50.0) in a new series (eg v3.50.x),
+then create a new branch in git (based on `master`) for the new release series:
 
-    $ git checkout -b v3.9.x
+    $ git checkout master
+    $ git checkout -b v3.50.x
 
-The `x` on the end as the minor version number is correct, as for branches
-all of the `3.9` series code will go into this same branch.  eg 3.9.0, 3.9.1, etc.
+The `x` on the end as the minor version number is correct there, as for branches
+all of the `3.50` series code will go into this same branch.  eg 3.50.0, 3.50.1, etc.
 
 ### In the new version branch
 
-1. Update the "CFBundleShortVersionString", "CFBundleGetInfoString", and "CFBundleVersion" strings in `src/app.plist`.  Use the full version for these.  eg `3.9.0`
+1. Update the "CFBundleShortVersionString", "CFBundleGetInfoString", and "CFBundleVersion" strings in `src/app.plist`.  Use the full version for these.  eg `3.50.0`
 2. In `src/version.h`, update the version number components as appropriate.
 3. In `installer/windows/variables.wxi`, update the version number components.
 
 ### In the master branch
 
-1. Update the "CFBundleShortVersionString" and "CFBundleVersion" version strings in src/app.plist.  The new version string needs to be the latest release number + .99 on the end.  eg if the new release is for version 3.9, then the master branch version of this string will be `3.9.99`.
+1. Update the "CFBundleShortVersionString" and "CFBundleVersion" version strings in src/app.plist.  The new version string needs to be the latest release number + .99 on the end.  eg if the new release is for version 3.9, then the master branch version of this string will be `3.50.99`.
 2. In `src/version.h`, update the version number components as appropriate.
 3. In `installer/windows/variables.wxi`, update the version number components.
 
@@ -55,7 +57,7 @@ all of the `3.9` series code will go into this same branch.  eg 3.9.0, 3.9.1, et
 
 ## Verify the versions of SQLCipher being bundled
 
-* Install the new OSX .app from the .dmg, start it, and check the SQLCipher version in the About dialog.  If this isn't at least 3.28.0 then something has gone wrong and needs to be fixed.
+* Install the new OSX .app from the .dmg, start it, and check the SQLCipher version in the About dialog.  If this isn't at least 3.41.0 then something has gone wrong and needs to be fixed.
 
 ## Add a good changelog
 
@@ -75,6 +77,7 @@ all of the `3.9` series code will go into this same branch.  eg 3.9.0, 3.9.1, et
 1. Update the download links
 2. Add a blog entry
 3. Add the new release to the releases section on the About page
+4. Add the same entry to the front page of the GitHub repo readme
 
 ## Notify packagers
 
@@ -88,7 +91,9 @@ Email, or ping via GitHub, our packagers to let them know about the new release:
 
 ## Update stats counters
 
-1. Create cronjob scripts to get the daily download count for the new release binaries
+1. Create cronjob scripts to get the daily download count for the new release binaries from GitHub
+
+[Note from Justin - Heh, I'm not sure if this is even still running.  Should look into that. :wink:]
 
 ## Notify people
 
@@ -97,8 +102,11 @@ Email, or ping via GitHub, our packagers to let them know about the new release:
    * On our [download server cluster](https://github.com/sqlitebrowser/db4s_cluster_downloader/blob/cef5ae7ffa65c1be448a55a619ff5df7a569c72f/main.go#L364)
 2. Email John Haller to let him know
 3. Send a tweet about it (retweet that from our personal accounts)
-4. Email SQLite Users &lt;sqlite-users@mailinglists.sqlite.org&gt; mailing list about the new release
+4. Announce the new release on the SQLite Users Forum: https://sqlite.org/forum/forum
+   * @chrisjlocke is active on that forum, so might be the right person to do this
 5. Update the MacOS X Homebrew formula, and the Homebrew Cask, for the new version
+   * Not sure who manages this any more, as it seems to be Community managed these days
 6. Add a mention of the new release on the [SQLCipher forums](https://discuss.zetetic.net/c/sqlcipher)
 7. Do a "News" item release on our SourceForge page (but don't upload the files there)
 8. Let the maintainers of the [Chocolatey package](https://chocolatey.org/packages/sqlitebrowser/ContactOwners) know
+   * Do we need to do anything for the WinGet repo?
