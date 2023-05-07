@@ -105,7 +105,7 @@ Email, or ping via GitHub, our packagers to let them know about the new release:
 4. Announce the new release on the SQLite Users Forum: https://sqlite.org/forum/forum
    * @chrisjlocke is active on that forum, so might be the right person to do this
 5. Update the MacOS X Homebrew formula, and the Homebrew Cask, for the new version
-   * Not sure who manages this any more, as it seems to be Community managed these days
+   * Homebrew Casks is well maintained by the community, but is generally handled by [@lucydodo](https://github.com/lucydodo)
 6. Add a mention of the new release on the [SQLCipher forums](https://discuss.zetetic.net/c/sqlcipher)
 7. Do a "News" item release on our SourceForge page (but don't upload the files there)
 8. Let the maintainers of the [Chocolatey package](https://chocolatey.org/packages/sqlitebrowser/ContactOwners) know
