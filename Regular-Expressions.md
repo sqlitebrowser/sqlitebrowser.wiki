@@ -1,3 +1,6 @@
+_This article is about using regular expression in sql queries.  You can also use [Regular Expressions in Filters](https://github.com/sqlitebrowser/sqlitebrowser/wiki/Using-the-Filters#regular-expression-filter) within the GUI._
+
+
 [SQLite](https://www.sqlite.org/) supports regular expressions in the `where` clause of a query. `regexp` is a reserved word as part of the language syntax but it is not quite "out of the box", as it requires a function to be hooked at run-time.
 
 DB Browser for SQLite (DB4S) provides this hooked function using a standard regular expression engine from Qt, the GUI framework on which DB4S is built, to provide a rich Perl-like pattern matching syntax.
@@ -27,3 +30,4 @@ Useful references:
 * If you get the message "no such function: regexp" you may have checked "Disable Regular Expression extension" on the Extensions tab of the Preferences dialog, or you are using a version of DB4S prior to 3.6,(released in April 2015).
 
 [[images/regexp_filter_checkbox_screenshot.png]]
+
