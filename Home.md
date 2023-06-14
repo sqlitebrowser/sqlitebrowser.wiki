@@ -32,6 +32,7 @@ Please feel welcome to create or update anything (related to the project) here. 
 * [[SpatiaLite on Windows]] - The steps needed for installing the SpatiaLite extension to SQLite, on Windows
 * [[Project Files]] - Save your frequently used SQL scripts with the database ... and other options
 * [[Command Line Interface]] - You can start DB4S passing some useful parameters
+* [[Running an Integrity Check]] - Confirming the database is healthy
 * [[Frequently Asked Questions]]
 
 ### For Developers
