@@ -40,6 +40,8 @@ For example, <kbd>Ctrl</kbd>+<kbd>"</kbd> is the shortcut for duplicating a row.
 * <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Left mouse button</kbd> follows the "link", that means:
   * If the column contains a foreign key, the referenced table is opened in a new data browser and the related row is filtered.
   * Otherwise, the cell content is interpreted as a URL or local file name, and it's opened in the browser or the default application, respectively.
+* <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd> sets focus to the filter line header (future version 3.13).
+* <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F</kbd> sets focus to the global filter line (future version 3.13).
 
 #### Edit Pragmas tab
 * <kbd>Ctrl</kbd> + <kbd>R</kbd> and <kbd>F5</kbd> refresh the pragma list.
