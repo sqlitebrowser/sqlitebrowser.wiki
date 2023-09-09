@@ -9,6 +9,11 @@ Keyboard shortcuts get automatically localized by Qt, and translating key names 
 ## Troubleshooting
 [[Translation merge conflicts|Translation conflicts]] - How to proceed with translation conflicts
 
+## Notes for developers
+Do not include anything invisible to the user, like hidden placeholders for the code, or parts of strings that shouldn't be changed by translators, like HTML markup or any kind of source code.
+
+Qt also allows adding notices to help translators. See [Writing Source Code for Translation](https://doc.qt.io/qt-5/i18n-source-translation.html)
+
 # Notes regarding languages
 
 ## German
