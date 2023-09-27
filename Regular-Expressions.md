@@ -19,6 +19,27 @@ Examples:
 ```sql
 SELECT * FROM test WHERE something REGEXP '(?i)el'; -- case insensitive
 ```
+
+This query will return every match beginning of string(^)
+```sql
+SELECT name FROM student WHERE name REGEXP '^sa'; -- Gives all the names starting with ‘sa’.Example- sam,samarth.
+```
+
+This query will return every match ending with string($)
+```sql
+SELECT name FROM student WHERE name REGEXP 'on$'; -- Gives all the names ending with ‘on’.
+```
+
+This query will return every match containing zero or one instance of the strings preceding it(?)
+```sql
+SELECT title FROM movies WHERE title REGEXP 'com?'; -- Gives all the titles that contain ‘com’.
+```
+
+This query will return every match which contain any character listed between the square brackets([abc]):
+```sql
+SELECT name FROM student_tbl WHERE name REGEXP '[jz]'; -- Gives all the names containing ‘j’ or ‘z’.Example – Lorentz, Rajs.
+```
+
 Useful references:
 
 * <https://www.sqlite.org/lang_expr.html#regexp> - Official SQLite documentation
