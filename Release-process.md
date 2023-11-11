@@ -27,7 +27,7 @@ all of the `3.50` series code will go into this same branch.  eg 3.50.0, 3.50.1,
 ### In the new version branch
 
 1. Update the "CFBundleShortVersionString", "CFBundleGetInfoString", and "CFBundleVersion" strings in `src/app.plist`.  Use the full version for these.  eg `3.50.0`
-2. In `src/version.h`, update the version number components as appropriate.
+2. In `CMakeLists.txt`, update the VERSION number components as appropriate.
 3. In `installer/windows/variables.wxi`, update the version number components.
 
 ### In the master branch
