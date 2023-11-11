@@ -33,7 +33,7 @@ all of the `3.50` series code will go into this same branch.  eg 3.50.0, 3.50.1,
 ### In the master branch
 
 1. Update the "CFBundleShortVersionString" and "CFBundleVersion" version strings in src/app.plist.  The new version string needs to be the latest release number + .99 on the end.  eg if the new release is for version 3.9, then the master branch version of this string will be `3.50.99`.
-2. In `src/version.h`, update the version number components as appropriate.
+2. In `CMakeLists.txt`, update the VERSION number components as appropriate.
 3. In `installer/windows/variables.wxi`, update the version number components.
 
 ## Build the application
