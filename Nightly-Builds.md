@@ -56,5 +56,5 @@ If neither of those work for you, then you can build DB4S yourself:
   * https://github.com/sqlitebrowser/sqlitebrowser/blob/master/BUILDING.md#generic-linux-and-freebsd
 
 ---
-**See also**
-[SQLite versions for previous downloads](https://github.com/sqlitebrowser/sqlitebrowser/wiki/SQLite-versions-for-previous-downloads)
+**See also**  
+* [SQLite versions for previous downloads](https://github.com/sqlitebrowser/sqlitebrowser/wiki/SQLite-versions-for-previous-downloads)
