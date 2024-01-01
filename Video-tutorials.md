@@ -1,5 +1,6 @@
 Some third-party video tutorials regarding DB Browser for SQLite.
 - [English](#english)
+  * [3.12 release](#312-release)
   * [3.10 release](#310-release)
   * [3.9 release](#39-release)
 - [Italiano](#italiano)
@@ -9,6 +10,10 @@ Some third-party video tutorials regarding DB Browser for SQLite.
 - [العربية](#العربية)
 - [Ελληνική γλώσσα](#Ελληνική-γλώσσα)
 ## English
+### 3.12 release
+[![Learn SQL Quickly & Join Data Easily, With This Simple Method](http://img.youtube.com/vi/PFARweUQjVg/0.jpg)](https://www.youtube.com/watch?v=PFARweUQjVg "Learn SQL Quickly & Join Data Easily, With This Simple Method")
+[Article](https://dev.to/linuxguist/learn-sql-quickly-join-data-easily-with-this-simple-method-get-into-11-new-professions--223g)
+
 ### 3.10 release
 [![How to create Sqlite database](http://img.youtube.com/vi/Pni6WxHFTUg/0.jpg)](http://www.youtube.com/watch?v=Pni6WxHFTUg "How to create Sqlite database")
 
