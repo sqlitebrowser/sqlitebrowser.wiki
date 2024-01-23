@@ -8,7 +8,7 @@ Consider the following table:
 
 [[images/filter1.png]]
 
-Say, you want to filter for those records where Field2 contains 'b'. In this case all you need to do is type 'b' in the column's filter:
+If you want to filter for those records where Field2 contains 'b', type 'b' in the column's filter:
 
 [[images/30_0935.jpg]]
 
@@ -16,20 +16,20 @@ To filter for 'b' exactly, type '=b'.
 
 [[images/30_1024.jpg]]
 
-Typing '%' can be used as a wild card. 'b%' filters for records starting with 'b', '%b' filters for records ending in 'b' and '%b%' filters for records containing a 'b' at any position (this is the default filter option). You are free to use as many '%' wild cards as you wish and in any combination. Here's an example:
+Typing '%' can be used as a wildcard. 'b%' filters for records starting with 'b', '%b' filters for records ending in 'b' and '%b%' filters for records containing a 'b' at any position (this is the default filter option). You are free to use as many '%' wildcards as you wish and in any combination. Here's an example:
 
 [[images/filter3.png]]
 
-By default, we perform a 'containing' filter for numbers and a 'containing' (non case sensitive) filter for text. You can change the case sensitivity in the Pragmas tab (release 3.11 or later). You can override the default 'containing' search by specifying a comparison operator. You can do so by adding one of the supported operators at the beginning of your query. Have a look at this example where we filter for those records with a value greater than one in Field3:
+By default, we perform a 'containing' filter for numbers and a 'containing' (non-case sensitive) filter for text. You can change the case sensitivity in the Pragmas tab (release 3.11 or later). You can override the default 'containing' search by specifying a comparison operator. You can do so by adding one of the supported operators at the beginning of your query. Have a look at this example where we filter for those records with a value greater than one in Field3:
 
 [[images/filter4.png]]
 
-For a full list of supported operators see the table below. You can also combine multiple filters by just using two or more input fields. By doing so a record must meet all criteria to be still shown:
+For a full list of supported operators, see the table below. You can combine multiple filters by using two or more input fields. By doing so a record must meet all criteria to be still shown:
 
 [[images/filter5.png]]
 
 ## Supported operators
-There are no default comparison operators used.  When filtering for both numbers and text, wild cards ('%') are allowed. The supported operators are:
+There are no default comparison operators used.  When filtering for both numbers and text, wildcards ('%') are allowed. The supported operators are:
 
 |Operator | Description         | Notes
 |---------|---------------------|------
@@ -37,8 +37,8 @@ There are no default comparison operators used.  When filtering for both numbers
 |<        | Less than           | 
 |>=       | Equal to or greater | 
 |<=       | Equal to or less    | 
-|=        | Equal to            | Unlike the default behaviour this performs an 100% exact search, i.e. case-dependent and '%' characters not treated as wild cards but as normal characters.
-|<>       | Unequal             | This is the opposite of the '=' operator, that is no wild cards allowed and case-dependent search.
+|=        | Equal to            | Unlike the default behaviour this performs a 100% exact search, i.e. case-dependent and '%' characters not treated as wildcards but as normal characters.
+|<>       | Unequal             | This is the opposite of the '=' operator, that is no wildcards allowed and case-dependent search.
 
 ## Range Operators
 
@@ -49,7 +49,7 @@ When filtering for numbers, a range operator can be specified by using the ~ ope
 [[images/30_1002.jpg]]
 
 ## "Use in Filter Expression" helper options
-For quick selection of the 'equal to' filter, you can click on any cell with the secondary mouse button and select the "Use as Exact Filter" option in order to get all the rows whose value in that column is the same as the chosen cell. Then you can modify the filter as you want. In the same context menu, you can select all the available filters through the "Use in Filter Expression" submenu using the current cell as value for the operator.
+For quick selection of the 'equal to' filter, you can click on any cell with the secondary mouse button and select the "Use as Exact Filter" option to get all the rows whose value in that column is the same as the chosen cell. Then you can modify the filter as you want. In the same context menu, you can select all the available filters through the "Use in Filter Expression" submenu using the current cell as a value for the operator.
 
 **NOTE** - Release 3.11
 
@@ -78,4 +78,4 @@ Finally, there is a new field: 'Filter in any column'. Type any number of words 
 **NOTE** - Release 3.12
 
 ## A look behind the scenes
-For those familiar with the SQL syntax the filters are very easy to understand. The filters are translated into the WHERE part of the SELECT statement, joined by AND operators. The default comparison operator is LIKE but can be overridden as described in the table above. We automatically detect a numeric search and omit the quote characters around the filter term in this case while adding them when filtering for text. Single quote characters are automatically escaped and can therefore safely be used in a filter query. In case of any doubt you might want to check the generated SQL statement using the SQL Log panel - just make sure it is set to showing SQL submitted by the 'Application'.
+For those familiar with the SQL syntax the filters are very easy to understand. The filters are translated into the WHERE part of the SELECT statement, joined by AND operators. The default comparison operator is LIKE but can be overridden as described in the table above. We automatically detect a numeric search and omit the quote characters around the filter term in this case while adding them when filtering for text. Single quote characters are automatically escaped and can be safely used in a filter query. In case of any doubt you might want to check the generated SQL statement using the SQL Log panel - just make sure it is set to showing SQL submitted by the 'Application'.
