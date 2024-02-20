@@ -46,3 +46,7 @@
   - [macOS](https://github.com/sqlitebrowser/sqlitebrowser/blob/master/installer/macos/build_sqlitebrowser_nightly.sh)
   - [Ubuntu](https://github.com/deepsidhu1313/db4s-build-ppa-packages)
   - [Windows](https://github.com/sqlitebrowser/sqlitebrowser/tree/master/installer/windows/nightly_build_scripts)
+- GitHub Actions
+  - Set up Self-Hosted Runner
+    - [macOS](https://github.com/sqlitebrowser/sqlitebrowser/wiki/Set-up-GitHub-Self%E2%80%90Hosted-Runner-(macOS))
+    - [Windows](https://github.com/sqlitebrowser/sqlitebrowser/wiki/Set-up-GitHub-Self%E2%80%90Hosted-Runner-(Windows))
