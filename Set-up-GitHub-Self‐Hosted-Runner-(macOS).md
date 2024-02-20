@@ -1,7 +1,7 @@
 This tutorial will walk you through configuring a self-hosted runner for GitHub Actions on macOS with an ARM64 processor.  
 It assumes that you have just performed a cleaen install of the macOS.
 
-If you have any questions, improvements ideas, or comments along the way, 
+If you have any questions, improvements ideas, or comments along the way,  
 please leave them in the [Discussion](https://github.com/sqlitebrowser/sqlitebrowser/discussions) or contact to [representative](https://github.com/lucydodo).
 
 ## Table of Contents
