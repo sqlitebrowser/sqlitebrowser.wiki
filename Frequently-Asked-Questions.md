@@ -6,3 +6,7 @@ Meanwhile, taking a look at the list of answered questions in [issues](https://g
 Paste the following into the "Execute SQL" tab, changing Destination and Source to match the relevant tables.
 
 `INSERT INTO Destination SELECT * FROM Source;`
+
+# How do I load a .db file that lives in a WSL - ubuntu network path (e.g. \\wsl$\Ubuntu\home\<my wsl username>\mysqlite3.db)
+Please edit a solution to this question here.
+
