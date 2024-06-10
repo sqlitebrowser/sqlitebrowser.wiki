@@ -5,7 +5,7 @@
 * Update the .ts files under src/translations, then commit them to the master branch:
 
 ```
-$ lupdate src/src.pro
+$ lupdate src/*.cpp src/*.ui src/*.h -ts src/translations/*.ts
 $ git add src/translations/*.ts
 $ git commit
 ```
@@ -15,7 +15,7 @@ $ git commit
 
 ## Update application version numbers (and commit + push the changes)
 
-If the new release is the first one (eg v3.50.0) in a new series (eg v3.50.x),
+If the new release is the first one (e.g. v3.50.0) in a new series (e.g. v3.50.x),
 then create a new branch in git (based on `master`) for the new release series:
 
     $ git checkout master
