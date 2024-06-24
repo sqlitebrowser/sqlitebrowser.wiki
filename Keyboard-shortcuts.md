@@ -12,8 +12,8 @@ For example, <kbd>Ctrl</kbd>+<kbd>"</kbd> is the shortcut for duplicating a row.
 ## Main window
 
 * <kbd>Ctrl</kbd> + <kbd>N</kbd> creates a new database.
-* <kbd>Ctrl</kbd> + <kbd>Tab</kbd> go to next tab.
-* <kbd>Ctrl</kbd> + <kbd>1</kbd>, <kbd>Ctrl</kbd> + <kbd>2</kbd>, etc. opens the recent file whose position in the list is the number used in the shorcut.
+* <kbd>Ctrl</kbd> + <kbd>Tab</kbd> goes to the next tab.
+* <kbd>Ctrl</kbd> + <kbd>1</kbd>, <kbd>Ctrl</kbd> + <kbd>2</kbd>, etc. opens the recent file whose position in the list is the number used in the shortcut.
 * <kbd>Ctrl</kbd> + <kbd>F4</kbd> or <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>W</kbd> to close the database file (future version 3.13).
 * <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>W</kbd> or <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F4</kbd> to close the project (including the database file) (future version 3.13).
 
@@ -23,7 +23,8 @@ These shortcuts work only for versions previous to 3.13:
 * <kbd>Alt</kbd> + <kbd>2</kbd> switches to the 'Browse Data' tab.
 * <kbd>Alt</kbd> + <kbd>3</kbd> switches to the 'Edit Pragmas' tab.
 * <kbd>Alt</kbd> + <kbd>4</kbd> switches to the 'Execute SQL' tab.
-In v3.13 use the underscored accelerators for tab switching and <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>0</kbd> for restoring the window layout.
+
+In v3.13, use the underscored accelerators for tab switching, and <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>0</kbd> for restoring the window layout.
 
 #### Database Structure tab
 * <kbd>Ctrl</kbd> + <kbd>R</kbd> and <kbd>F5</kbd> refresh the database structure.
@@ -46,7 +47,7 @@ In v3.13 use the underscored accelerators for tab switching and <kbd>Ctrl</kbd> 
 * <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F</kbd> sets focus to the global filter line (future version 3.13).
 
 #### Edit Pragmas tab
-* <kbd>Ctrl</kbd> + <kbd>R</kbd> and <kbd>F5</kbd> refresh the pragma list.
+* <kbd>Ctrl</kbd> + <kbd>R</kbd> and <kbd>F5</kbd> refresh the pragma values.
 
 #### Execute SQL tab
 * <kbd>Ctrl</kbd> + <kbd>Return</kbd> executes the SQL commands.
@@ -57,8 +58,8 @@ In v3.13 use the underscored accelerators for tab switching and <kbd>Ctrl</kbd> 
 ## Edit dialog and edit pane
 * <kbd>Ctrl</kbd> + <kbd>Return</kbd> clicks the Apply button.
 * <kbd>Insert</kbd> toggles overwrite mode in both text editor and hex editor.
-* <kbd>Ctrl</kbd> + <kbd>F</kbd> Opens the Find dialog (version 3.12).
-* <kbd>Ctrl</kbd> + <kbd>H</kbd> Opens the Find/Replace dialog (version 3.12).
+* <kbd>Ctrl</kbd> + <kbd>F</kbd> opens the Find dialog (version 3.12).
+* <kbd>Ctrl</kbd> + <kbd>H</kbd> opens the Find/Replace dialog (version 3.12).
 
 ## Edit Table dialog
 * <kbd>Ctrl</kbd> + <kbd>Return</kbd> clicks the OK button.
