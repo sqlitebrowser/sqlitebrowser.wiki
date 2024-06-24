@@ -13,17 +13,17 @@ For example, <kbd>Ctrl</kbd>+<kbd>"</kbd> is the shortcut for duplicating a row.
 
 * <kbd>Ctrl</kbd> + <kbd>N</kbd> creates a new database.
 * <kbd>Ctrl</kbd> + <kbd>Tab</kbd> go to next tab.
+* <kbd>Ctrl</kbd> + <kbd>1</kbd>, <kbd>Ctrl</kbd> + <kbd>2</kbd>, etc. opens the recent file whose position in the list is the number used in the shorcut.
+* <kbd>Ctrl</kbd> + <kbd>F4</kbd> or <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>W</kbd> to close the database file (future version 3.13).
+* <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>W</kbd> or <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F4</kbd> to close the project (including the database file) (future version 3.13).
+
+These shortcuts work only for versions previous to 3.13:
 * <kbd>Alt</kbd> + <kbd>0</kbd> restores the window layout used by the application by default (version 3.12).
 * <kbd>Alt</kbd> + <kbd>1</kbd> switches to the 'Database Structure' tab.
 * <kbd>Alt</kbd> + <kbd>2</kbd> switches to the 'Browse Data' tab.
 * <kbd>Alt</kbd> + <kbd>3</kbd> switches to the 'Edit Pragmas' tab.
 * <kbd>Alt</kbd> + <kbd>4</kbd> switches to the 'Execute SQL' tab.
-
-* <kbd>Ctrl</kbd> + <kbd>1</kbd>, <kbd>Ctrl</kbd> + <kbd>2</kbd>, etc. opens the recent file whose position in the list is the number entered in the shorcut.
-
-* <kbd>Ctrl</kbd> + <kbd>F4</kbd> or <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>W</kbd> to close the database file (future version 3.13).
-* <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>W</kbd> or <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F4</kbd> to close the project (including the database file) (future version 3.13).
-
+In v3.13 use the underscored accelerators for tab switching and <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>0</kbd> for restoring the window layout.
 
 #### Database Structure tab
 * <kbd>Ctrl</kbd> + <kbd>R</kbd> and <kbd>F5</kbd> refresh the database structure.
