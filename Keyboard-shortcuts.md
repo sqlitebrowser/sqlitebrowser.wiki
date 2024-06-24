@@ -31,8 +31,8 @@ In v3.13, use the underscored accelerators for tab switching, and <kbd>Ctrl</kbd
 
 #### Browse Data tab
 * <kbd>Ctrl</kbd> + <kbd>R</kbd> and <kbd>F5</kbd> refresh the currently browsed table.
-* <kbd>Ctrl</kbd> + <kbd>Space</kbd> selects the entire rows of the currently selected cells.
-* <kbd>Shift</kbd> + <kbd>Space</kbd> selects the entire columns of the currently selected cells.
+* <kbd>Ctrl</kbd> + <kbd>Space</kbd> selects the entire columns of the currently selected cells.
+* <kbd>Shift</kbd> + <kbd>Space</kbd> selects the entire rows of the currently selected cells.
 * <kbd>Ctrl</kbd> + <kbd>"</kbd> duplicates the currently selected record.
 * <kbd>Ctrl</kbd> + <kbd>'</kbd> copies the data from the cell above the current (version 3.11).
 * <kbd>Ctrl</kbd> + <kbd>PageUp</kbd> and <kbd>Ctrl</kbd> + <kbd>PageDown</kbd> switch the currently browsed table to the previous or the next table.
