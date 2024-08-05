@@ -1,0 +1,42 @@
+# CHANGELOG for DB4S
+
+All notable changes to the **Database Browser for SQLite** -
+DB4S - project are documented in this file.  
+The format is based on
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to
+[Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+> https://github.com/sqlitebrowser/sqlitebrowser/releases/tag/continuous, https://github.com/sqlitebrowser/sqlitebrowser/releases/tag/nightly
+
+### Added
+
+- _none_
+
+### Changed
+ 
+- _none_
+
+### Fixed
+
+#### ExtendedTableWidget
+- Troubleshoot 'Copy as SQL' action on a cell results in string being copied. ([#1952](https://github.com/sqlitebrowser/sqlitebrowser/issues/1952), [1ebe7bf2505d91876da6f0bb29d597edc3834015](https://github.com/sqlitebrowser/sqlitebrowser/commit/1ebe7bf2505d91876da6f0bb29d597edc3834015)
+
+#### etc.
+- Replace `http` with `https` in the `AboutDialog` and `MainWindow`. ([9832a52d95001397cc75e9780c0864672b6860c7)](https://github.com/sqlitebrowser/sqlitebrowser/commit/9832a52d95001397cc75e9780c0864672b6860c7)))
+
+### Removed
+
+- _none_
+
+## [3.13.0] - 2024-07-23 UTC
+
+> https://github.com/sqlitebrowser/sqlitebrowser/releases/tag/v3.13.0
+
+Release version of DB4S - DB Browser for SQLite.
+The basic features of the program are described in the
+[README.](https://github.com/sqlitebrowser/sqlitebrowser)
+
+Download release versions from
+[https://sqlitebrowser.org/dl/](https://sqlitebrowser.org/dl/)
