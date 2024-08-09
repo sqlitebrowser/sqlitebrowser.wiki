@@ -12,7 +12,7 @@ and this project adheres to
 
 ### Added
 
-- _none_
+- Added links to the wiki as help for many dialogs ([7af1256](https://github.com/sqlitebrowser/sqlitebrowser/commit/7af12565e77a5d88a0530a019aedd210763027b7), [b5abc86](https://github.com/sqlitebrowser/sqlitebrowser/commit/b5abc868aef3cc5ca908eb0af61e182205aa2291))
 
 ### Changed
  
