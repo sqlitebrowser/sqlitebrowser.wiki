@@ -16,7 +16,7 @@ and this project adheres to
 
 ### Changed
  
-- _none_
+- Pragma names and values can now be translated ([bf62f3a](https://github.com/sqlitebrowser/sqlitebrowser/commit/bf62f3a), [ad00ad4](https://github.com/sqlitebrowser/sqlitebrowser/commit/ad00ad4), [#3697](https://github.com/sqlitebrowser/sqlitebrowser/pull/3697)).
 
 ### Fixed
 
