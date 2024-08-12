@@ -17,6 +17,7 @@ and this project adheres to
 ### Changed
  
 - Pragma names and values can now be translated ([bf62f3a](https://github.com/sqlitebrowser/sqlitebrowser/commit/bf62f3a), [ad00ad4](https://github.com/sqlitebrowser/sqlitebrowser/commit/ad00ad4), [#3697](https://github.com/sqlitebrowser/sqlitebrowser/pull/3697)).
+- When editing the DB cells, expanded queries with parameters are included in the SQL Log. [ac3209f](https://github.com/sqlitebrowser/sqlitebrowser/commit/ac3209f9e1e0b1386cebea9ab60c71d84632f5c1)
 
 ### Fixed
 
