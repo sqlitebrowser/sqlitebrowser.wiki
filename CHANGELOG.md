@@ -7,28 +7,26 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 > https://github.com/sqlitebrowser/sqlitebrowser/releases/tag/continuous, https://github.com/sqlitebrowser/sqlitebrowser/releases/tag/nightly
 
 ### Added
-
-- Added links to the wiki as help for many dialogs ([7af1256](https://github.com/sqlitebrowser/sqlitebrowser/commit/7af12565e77a5d88a0530a019aedd210763027b7), [b5abc86](https://github.com/sqlitebrowser/sqlitebrowser/commit/b5abc868aef3cc5ca908eb0af61e182205aa2291))
+- Add links to the wiki as help for many dialogs (7af1256, b5abc86)
 
 ### Changed
- 
-- Pragma names and values can now be translated ([bf62f3a](https://github.com/sqlitebrowser/sqlitebrowser/commit/bf62f3a), [ad00ad4](https://github.com/sqlitebrowser/sqlitebrowser/commit/ad00ad4), [#3697](https://github.com/sqlitebrowser/sqlitebrowser/pull/3697)).
-- When editing the DB cells, expanded queries with parameters are included in the SQL Log. [ac3209f](https://github.com/sqlitebrowser/sqlitebrowser/commit/ac3209f9e1e0b1386cebea9ab60c71d84632f5c1)
+- Pragma names and values can now be translated (#3697, bf62f3a, ad00ad4)
+- When editing the DB cells, expanded queries with parameters are included in the SQL Log (ac3209f)
 
 ### Fixed
-
 #### ExtendedTableWidget
-- Troubleshoot 'Copy as SQL' action on a cell results in string being copied. ([#1952](https://github.com/sqlitebrowser/sqlitebrowser/issues/1952), [1ebe7bf2505d91876da6f0bb29d597edc3834015](https://github.com/sqlitebrowser/sqlitebrowser/commit/1ebe7bf2505d91876da6f0bb29d597edc3834015)
+- Troubleshoot 'Copy as SQL' action on a cell results in string being copied (#1952, 1ebe7bf)
 
 #### Global
-- Fix "Argument Missing" error in Korean translation (cd518dee13e60d499d4c34b0b7b1ba1ddb52b26a, #3635, #3692)
+- Fix "Argument Missing" error in Korean translation (#3635, #3692, cd518de)
 - Fix a bug that prevented autocomplete from working in some race conditions (#2567, #3706)
 - Fix an issue that caused apps to crash on some older versions of macOS (#3691)
-- Troubleshoot poor HiDPI support on Windows
+- Fix an issue with outputting the wrong version on macOS
+- Troubleshooting poor HiDPI support on Windows (#3684)
 
 #### etc.
-- Replace `http` with `https` in the `AboutDialog` and `MainWindow`. ([9832a52d95001397cc75e9780c0864672b6860c7)](https://github.com/sqlitebrowser/sqlitebrowser/commit/9832a52d95001397cc75e9780c0864672b6860c7)))
-- Fix misleading links to Qt license information (3bbedaf57d77ca4234156193a5d978db1d3554dc, #3684)
+- Fix misleading links to Qt license information (8361aa5)
+- Replace 'http' with 'https' in the 'AboutDialog' and 'MainWindow' (9832a52)
 
 ### Removed
 
