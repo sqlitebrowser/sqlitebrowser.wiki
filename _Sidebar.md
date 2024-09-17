@@ -2,6 +2,7 @@
 
 **Getting Started**
 - [[Licensing]]
+- [[CHANGELOG]]
 
 **For Users**
 - [[Encrypted Databases]]
@@ -50,3 +51,6 @@
   - Set up Self-Hosted Runner
     - [macOS](https://github.com/sqlitebrowser/sqlitebrowser/wiki/Set-up-GitHub-Self%E2%80%90Hosted-Runner-(macOS))
     - [Windows](https://github.com/sqlitebrowser/sqlitebrowser/wiki/Set-up-GitHub-Self%E2%80%90Hosted-Runner-(Windows))
+
+**For Translate Contributors**
+- [[Translation Contributor List]]
