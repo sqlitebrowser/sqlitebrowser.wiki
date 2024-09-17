@@ -1,0 +1,28 @@
+By registering your GitHub username on this wiki page, you can receive notifications of translation requests and review requests for translation PRs.  
+Of course, you can also remove your name from the list at any time :)
+
+| Locale 	|         Language         	| Translators 	|
+|:------:	|:------------------------:	|:-----------:	|
+|  ar_SA 	|          Arabic          	|             	|
+|   cs   	|           Czech          	|             	|
+|   de   	|          German          	|             	|
+|  en_GB 	| English (United Kingdom) 	|             	|
+|  es_ES 	|          Spanish         	|             	|
+|   fa   	|          Persian         	|             	|
+|   fr   	|          French          	|             	|
+|   id   	|        Indonesian        	|             	|
+|   it   	|          Italian         	|             	|
+|   ja   	|         Japanese         	|             	|
+|  ko_KR 	|          Korean          	|  @lucydodo  	|
+|   nl   	|           Dutch          	|             	|
+|   pl   	|          Polish          	|             	|
+|  pt_BR 	|        Portuguese        	|             	|
+|   ro   	|         Romanian         	|             	|
+|   ru   	|          Russian         	|             	|
+|   sv   	|          Swedish         	|             	|
+|   tr   	|          Turkish         	|             	|
+|  uk_UA 	|         Ukrainian        	|             	|
+|   zh   	|   Chinese (Simplified)   	|             	|
+|  zh_TW 	|   Chinese (Traditional)  	|             	|
+
+Thank you for your contributions. Happy Translate!
