@@ -1,5 +1,6 @@
 By registering your GitHub username on this wiki page,  
-you can receive notifications of translation requests and review requests for translation PRs.  
+you can receive notifications of translation requests and review requests for translation PRs.
+
 Of course, you can also remove your name from the list at any time :)
 
 | Locale 	|         Language         	| Translators 	|
