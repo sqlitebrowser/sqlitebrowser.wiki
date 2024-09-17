@@ -7,7 +7,7 @@ Of course, you can also remove your name from the list at any time :)
 |:------:	|:------------------------:	|:-----------:	|
 |  ar_SA 	|          Arabic          	|             	|
 |   cs   	|           Czech          	|             	|
-|   de   	|          German          	|             	|
+|   de   	|          German          	| @FriedrichFroebel |
 |  en_GB 	| English (United Kingdom) 	|             	|
 |  es_ES 	|          Spanish         	|             	|
 |   fa   	|          Persian         	|             	|
