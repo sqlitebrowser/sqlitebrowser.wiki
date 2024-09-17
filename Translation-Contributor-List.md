@@ -13,7 +13,7 @@ Of course, you can also remove your name from the list at any time :)
 |   fa   	|          Persian         	|             	|
 |   fr   	|          French          	|             	|
 |   id   	|        Indonesian        	|             	|
-|   it   	|          Italian         	|             	|
+|   it   	|          Italian         	|  @GortiZ6    	|
 |   ja   	|         Japanese         	|             	|
 |  ko_KR 	|          Korean          	|  @lucydodo  	|
 |   nl   	|           Dutch          	|             	|
