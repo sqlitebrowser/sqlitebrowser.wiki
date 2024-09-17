@@ -14,7 +14,7 @@ Of course, you can also remove your name from the list at any time :)
 |   fr   	|          French          	|             	|
 |   id   	|        Indonesian        	|             	|
 |   it   	|          Italian         	|  @GortiZ6    	|
-|   ja   	|         Japanese         	|             	|
+|   ja   	|         Japanese         	|  @hrwatahiki	|
 |  ko_KR 	|          Korean          	|  @lucydodo  	|
 |   nl   	|           Dutch          	|             	|
 |   pl   	|          Polish          	|             	|
