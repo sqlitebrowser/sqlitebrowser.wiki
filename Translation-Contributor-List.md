@@ -27,4 +27,4 @@ Of course, you can also remove your name from the list at any time :)
 |   zh   	|   Chinese (Simplified)   	|             	|
 |  zh_TW 	|   Chinese (Traditional)  	|             	|
 
-Thank you for your contributions. Happy Translate!
+Thank you for your contributions. Happy translating!
