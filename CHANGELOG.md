@@ -3,15 +3,18 @@
 All notable changes to the **Database Browser for SQLite** -DB4S - project are documented in this file.  
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased] & [v3.13.1-rc1]
+## [Unreleased] & [v3.13.1-rc2]
 > https://github.com/sqlitebrowser/sqlitebrowser/releases/tag/continuous, https://github.com/sqlitebrowser/sqlitebrowser/releases/tag/nightly
-> https://github.com/sqlitebrowser/sqlitebrowser/releases/tag/v3.13.1-rc1
+> https://github.com/sqlitebrowser/sqlitebrowser/releases/tag/v3.13.1-rc2
 
 ### Added
 - Add links to the wiki as help for many dialogs (7af1256, b5abc86)
 
 ### Changed
+- **Improve icon image for links in 'Help' menu (#3693, 027c6a8)**
 - Pragma names and values can now be translated (#3697, bf62f3a, ad00ad4)
+- **Remove trailing characters when copying a single cell (#3735, 20f481a)**
+- **Update AppImage binary to use the latest SQLCipher libarry (#3744, 21ba2d0)**
 - When editing the DB cells, expanded queries with parameters are included in the SQL Log (ac3209f)
 
 ### Fixed
@@ -23,6 +26,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Fix a bug that prevented autocomplete from working in some race conditions (#2567, #3706)
 - Fix an issue that caused apps to crash on some older versions of macOS (#3691)
 - Fix an issue with outputting the wrong version on macOS
+- **Fix an issue when selecting queries containing multi-byte strings (#3731, f89097c)**
 - Troubleshooting poor HiDPI support on Windows (#3684)
 
 #### etc.
