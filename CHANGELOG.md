@@ -16,10 +16,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Remove trailing characters when copying a single cell (#3735, 20f481a)**
 - **Update AppImage binary to use the latest SQLCipher libarry (#3744, 21ba2d0)**
 - When editing the DB cells, expanded queries with parameters are included in the SQL Log (ac3209f)
+- **Change the default to install a shortcut to the Start menu when installing on Windows (623bec6)**
 
 ### Fixed
 #### ExtendedTableWidget
 - Troubleshoot 'Copy as SQL' action on a cell results in string being copied (#1952, 1ebe7bf)
+- **Use Tab to close autocomplete popup and move to next item (3aff8c9)**
 
 #### Global
 - Fix "Argument Missing" error in Korean translation (#3635, #3692, cd518de)
@@ -32,6 +34,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 #### etc.
 - Fix misleading links to Qt license information (8361aa5)
 - Replace 'http' with 'https' in the 'AboutDialog' and 'MainWindow' (9832a52)
+- Translation
+  - German (#3749, 8e38bf0)
+  - Indonesian (#3756, 6100595)
+  - Japanese (#3755, e0f6aea)
+  - Korean (7bbfcf9)
+  - Spanish (ac33918)
 
 ### Removed
 
