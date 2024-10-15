@@ -11,7 +11,7 @@ Of course, you can also remove your name from the list at any time :)
 |  en_GB 	| English (United Kingdom) 	|             	|
 |  es_ES 	|          Spanish         	|             	|
 |   fa   	|          Persian         	|             	|
-|   fr   	|          French          	|             	|
+|   fr   	|          French          	|  @ShogunDevs  |
 |   id   	|        Indonesian        	|             	|
 |   it   	|          Italian         	|  @GortiZ6    	|
 |   ja   	|         Japanese         	|  @hrwatahiki	|
