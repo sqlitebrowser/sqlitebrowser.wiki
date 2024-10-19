@@ -1,6 +1,6 @@
 DB Browser for SQLite allows you to plot simple graphs based on table or query data.
 
-The Plot Dock is the place to configure and plot the graphs. The first step is to browse the table that you want use for plotting or execute a query that will give you the data for plotting. If the Plot Dock is not visible use <kbd>Ctrl</kbd>+<kbd>D</kbd> or select the _View | Plot_ menu entry.
+The Plot Dock is the place to configure and plot the graphs. The first step is to browse the table that you want to use for plotting, or execute a query that will give you the data for plotting. If the Plot Dock is not visible, use <kbd>Ctrl</kbd>+<kbd>D</kbd> or select the _View | Plot_ menu entry.
 
 [[images/Plot-dock-1.png]]
 
@@ -11,7 +11,7 @@ The upper table in the dock shows the list of columns of the currently browsed t
 - Time: strings with format "hh:mm:ss"
 - Label: other string formats. Selecting this column as X axis will produce a Bars plot with the column values as labels for the bars
 - Numeric: integer or real values
-Double-clicking the Y cells you can change the used color for that graph.
+Double-clicking the Y cells, you can change the used color for that graph.
 
 [[images/Plot-dock-2.png]]
 
@@ -41,11 +41,11 @@ You can use the following action to interact with the plot:
 
 ## Bar charts
 
-If you select an X column of Label type you will get a bar chart using those values as labels for the bars.
+If you select an X column of Label type, you will get a bar chart using those values as labels for the bars.
 
 [[images/Plot-dock-10.png]]
 
-Using the context menu you can toggle between stacked and grouped bars and activate the legend.
+Using the context menu, you can toggle between stacked and grouped bars and activate the legend.
 
 [[images/Plot-dock-8.png]]
 
@@ -56,7 +56,7 @@ Using the context menu you can toggle between stacked and grouped bars and activ
 ## Export options
 You can export the plot in different image formats using the "Save current plot..." button ![Save current plot...](https://raw.githubusercontent.com/sqlitebrowser/sqlitebrowser/master/src/icons/picture_save.png).
 
-Using the context menu you can:
+Using the context menu, you can:
 - print the plot or export it to PDF, selecting the "Print..." option ![Print](https://raw.githubusercontent.com/sqlitebrowser/sqlitebrowser/master/src/icons/printer.png). 
 - copy the plot as image to the system clipboard, selecting the "Copy" option ![Copy](https://raw.githubusercontent.com/sqlitebrowser/sqlitebrowser/master/src/icons/page_copy.png).
 
