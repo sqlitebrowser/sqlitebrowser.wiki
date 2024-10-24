@@ -6,7 +6,7 @@ Mac users have to press <kbd>⌘</kbd> instead of <kbd>Ctrl</kbd>
 
 Note that for some key combinations where a symbol is used, you might need to add the <kbd>Shift</kbd> or the <kbd>AltGr</kbd> key to the combination if your keyboard layout requires it to enter the symbol.
 
-For example, <kbd>Ctrl</kbd>+<kbd>"</kbd> is the shortcut for duplicating a row. However, some keyboard layouts need the <kbd>Shift</kbd> key pressed in order to trigger a <kbd>"</kbd>. For example in the Spanish (Spain) and British keyboard layouts, you'll need to actually press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>2</kbd>.
+For example, <kbd>Ctrl</kbd>+<kbd>"</kbd> is the shortcut for duplicating a row. However, some keyboard layouts need the <kbd>Shift</kbd> key pressed in order to trigger a <kbd>"</kbd>. For example, in the Spanish (Spain) and British keyboard layouts, you'll need to actually press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>2</kbd>.
 
 ---
 ## Main window
@@ -14,8 +14,8 @@ For example, <kbd>Ctrl</kbd>+<kbd>"</kbd> is the shortcut for duplicating a row.
 * <kbd>Ctrl</kbd> + <kbd>N</kbd> creates a new database.
 * <kbd>Ctrl</kbd> + <kbd>Tab</kbd> goes to the next tab.
 * <kbd>Ctrl</kbd> + <kbd>1</kbd>, <kbd>Ctrl</kbd> + <kbd>2</kbd>, etc. opens the recent file whose position in the list is the number used in the shortcut.
-* <kbd>Ctrl</kbd> + <kbd>F4</kbd> or <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>W</kbd> to close the database file (future version 3.13).
-* <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>W</kbd> or <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F4</kbd> to close the project (including the database file) (future version 3.13).
+* <kbd>Ctrl</kbd> + <kbd>F4</kbd> or <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>W</kbd> to close the database file (version 3.13).
+* <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>W</kbd> or <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F4</kbd> to close the project (including the database file) (version 3.13).
 
 These shortcuts work only for versions previous to 3.13:
 * <kbd>Alt</kbd> + <kbd>0</kbd> restores the window layout used by the application by default (version 3.12).
@@ -24,7 +24,7 @@ These shortcuts work only for versions previous to 3.13:
 * <kbd>Alt</kbd> + <kbd>3</kbd> switches to the 'Edit Pragmas' tab.
 * <kbd>Alt</kbd> + <kbd>4</kbd> switches to the 'Execute SQL' tab.
 
-In v3.13, use the underscored accelerators for tab switching, and <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>0</kbd> for restoring the window layout.
+In v3.13, use the underscored accelerators for tab switching, and <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>0</kbd> for restoring the window layout (<kbd>Ctrl</kbd> + <kbd>0</kbd> since v3.13.2).
 
 #### Database Structure tab
 * <kbd>Ctrl</kbd> + <kbd>R</kbd> and <kbd>F5</kbd> refresh the database structure.
@@ -43,8 +43,8 @@ In v3.13, use the underscored accelerators for tab switching, and <kbd>Ctrl</kbd
 * <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Left mouse button</kbd> follows the "link", that means:
   * If the column contains a foreign key, the referenced table is opened in a new data browser and the related row is filtered.
   * Otherwise, the cell content is interpreted as a URL or local file name, and it's opened in the browser or the default application, respectively.
-* <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd> sets focus to the filter line header (future version 3.13).
-* <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F</kbd> sets focus to the global filter line (future version 3.13).
+* <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd> sets focus to the filter line header (version 3.13).
+* <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F</kbd> (version 3.13.0 and 3.13.1) or <kbd>F3</kbd> (since version 3.13.2) sets focus to the global filter line.
 
 #### Edit Pragmas tab
 * <kbd>Ctrl</kbd> + <kbd>R</kbd> and <kbd>F5</kbd> refresh the pragma values.
@@ -117,9 +117,9 @@ Key | Command
 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Del</kbd>	|	Delete line to right
 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd>	|	Delete current line
 <kbd>Ctrl</kbd>+<kbd>L</kbd>	|	Cut current line
-<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd>	|	Copy current line (before future v3.13)
-<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Insert</kbd>	|	Copy current line (after future v3.13)
-<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd>	|	Open SQL file in new tab (before future v3.13)
+<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd>	|	Copy current line (before v3.13)
+<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Insert</kbd>	|	Copy current line (after v3.13)
+<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd>	|	Open SQL file in new tab (before v3.13)
 <kbd>Ctrl</kbd>+<kbd>T</kbd>	|	Transpose current and previous lines
 <kbd>Ctrl</kbd>+<kbd>A</kbd>	|	Select all
 <kbd>Ctrl</kbd>+<kbd>D</kbd>	|	Duplicate selection
