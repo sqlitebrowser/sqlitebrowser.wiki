@@ -25,5 +25,5 @@ Click OK and the selected format is then applied to the display of the column.
 Some considerations have to be taken into account when using display formats:
 * Data is not editable (or only via the Edit Dialog) because it isn't
   transformed back yet.
-* Display format customization is supported starting version 3.12.0 (issue [#573](https://github.com/sqlitebrowser/sqlitebrowser/issues/573)). You can use any format function you like from the [SQLite set of functions](https://www.sqlite.org/lang_corefunc.html). The combo-box will change its text to "Custom" in that case.
+* Display format customization is supported starting version 3.12.0 (issue [#573](https://github.com/sqlitebrowser/sqlitebrowser/issues/573)). You can use any format function you like from the [SQLite set of functions](https://www.sqlite.org/lang_corefunc.html) or from any loaded extension. The combo-box will change its text to "Custom" in that case.
 * There is a different customizable style for columns, for which a format has been set (v3.13.0 and greater). (issue [#3404](https://github.com/sqlitebrowser/sqlitebrowser/issues/3404))
