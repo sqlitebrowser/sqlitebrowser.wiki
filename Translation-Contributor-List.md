@@ -20,7 +20,7 @@ Of course, you can also remove your name from the list at any time :)
 |   pl   	|          Polish          	|             	|
 |  pt_BR 	|        Portuguese        	|             	|
 |   ro   	|         Romanian         	|             	|
-|   ru   	|          Russian         	|             	|
+|   ru   	|          Russian         	|  @MeltoSanto  |
 |   sv   	|          Swedish         	|             	|
 |   tr   	|          Turkish         	|             	|
 |  uk_UA 	|         Ukrainian        	|             	|
