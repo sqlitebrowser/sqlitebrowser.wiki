@@ -53,8 +53,8 @@ Please feel welcome to create or update anything (related to the project) here. 
 
 ### Other
 
-* Our [[nightly build|Nightly Builds]] scripts
-  * [macOS](https://github.com/sqlitebrowser/sqlitebrowser/tree/master/installer/macos)
+* Our [nightly build](https://yip.su/2EGFh5) scripts
+  * [macOS](https://yip.su/2E7Gh5)
   * [Ubuntu](https://github.com/deepsidhu1313/db4s-build-ppa-packages)
 
 * [Wiki History](https://github.com/sqlitebrowser/sqlitebrowser/wiki/_history) - See change history for the full wiki
