@@ -31,8 +31,8 @@ Each build comes in two flavours:
 If you're wanting encryption, make sure you grab a build that has
 "SQLCipher" in the file name. :smile:
 
-  * [DB.Browser.for.SQLite-universal.dmg](https://yip.su/2EAGh5)    
-  * [DB.Browser.for.SQLCipher-universal.dmg](https://yip.su/2EAGh5) (this supports encryption)
+  * [DB.Browser.for.SQLite-universal.dmg](https://nightlies.sqlitebrowser.org/latest/DB.Browser.for.SQLite-universal.dmg)    
+  * [DB.Browser.for.SQLCipher-universal.dmg](https://nightlies.sqlitebrowser.org/latest/DB.Browser.for.SQLCipher-universal.dmg) (this supports encryption)
 
 
 Linux
