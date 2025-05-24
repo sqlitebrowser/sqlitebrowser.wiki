@@ -1,6 +1,6 @@
 **DB Browser for SQLite** has a command line interface.
 
-Usage: sqlitebrowser [options] [db or [[project file|Project Files]]]
+Usage: `sqlitebrowser [options] [<database>|<project>|csv-file]`
 
 Possible command line arguments:
 
