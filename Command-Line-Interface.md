@@ -6,15 +6,19 @@ Possible command line arguments:
 
 Short option | Long option | Argument | Description
 -- | -- | -- | --
-  -h| --help	|	|Show command line options
-  -q| --quit	|	|Exit application after running scripts
-  -s| --sql	| [file]	|Execute this SQL file after opening the DB
-  -t| --table	| [table]	|Browse this table after opening the DB
-  -R| --read-only	|	|Open database in read-only mode
-  -o| --option	|[group/setting=value]	|Run application with this setting temporarily set to value
-  -O| --save-option	|[group/setting=value]	|Permanently change setting to specified value before starting the application
-  -v| --version	|	|Display the current version
-&nbsp;|  	| [file] |Open this SQLite database or project file
+  -h | --help |        |  Show command line options
+  -q | --quit |       |  Exit application after running scripts
+  -s | --sql  | file  |  Execute this SQL file after opening the DB
+ N/A | --import-csv | file | Import this CSV file into the passed DB or into a new DB
+  -t | --table | table | Browse this table, or use it as target of a data import
+  -R | --read-only |  |  Open database in read-only mode
+  -S | --settings | settings_file |  Run application based on this settings file
+  -o | --option | group/settings=value |  Run application with this setting temporarily set to value
+  -O | --save-option | group/settings=value | Run application saving this value for this setting
+  -v | --version |    |  Display the current version
+N/A | | database |  Open this SQLite database
+N/A | | project  |  Open this project file (*.sqbpro)
+N/A | | csv-file |  Import this CSV file into an in-memory database
 
 
 ## Examples
