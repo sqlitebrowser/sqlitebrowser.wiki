@@ -34,7 +34,7 @@ You can do a secondary-button click on the column header to get additional opera
 * Hide column
 * Show all columns
 * Select column
-* Edit [[Display-Formats|display format]]
-* Set [[Encodings|encoding]]
+* Edit [[display format|Display-Formats]]
+* Set [[encoding|Encodings]]
 * Set encoding for all tables
 * Copy column name to the clipboard
