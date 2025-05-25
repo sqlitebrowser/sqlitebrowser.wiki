@@ -25,9 +25,8 @@ To highlight a group of adjacent columns you can use the context menu that appea
 
 Another way to highlight multiple columns is to use the shortcut <kbd>Ctrl</kbd>+<kbd>Space</kbd>. Start by highlighting a group of cells in the data area that span the columns required. Then type <kbd>Ctrl</kbd>+<kbd>Space</kbd>. The highlight changes to whole columns.
 
-### Additional operations on the column
+### Additional operations on columns
 You can do a secondary-button click on the column header to get additional operations:
-![Uploading imagen.png…]()
 
 * Show [row-id](https://www.sqlite.org/lang_createtable.html#rowid) column
 * Freeze columns
