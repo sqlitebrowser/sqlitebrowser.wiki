@@ -23,7 +23,7 @@ Of course, you can also remove your name from the list at any time :)
 |   ru   	|          Russian         	|  @MeltoSanto  |
 |   sv   	|          Swedish         	|             	|
 |   tr   	|          Turkish         	|             	|
-|  uk_UA 	|         Ukrainian        	|             	|
+|  uk_UA 	|         Ukrainian        	|  @acid-jack 	|
 |   zh   	|   Chinese (Simplified)   	|             	|
 |  zh_TW 	|   Chinese (Traditional)  	|             	|
 
