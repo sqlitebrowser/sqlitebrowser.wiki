@@ -20,6 +20,9 @@ Loading a project file automatically loads the database it is linked to, so you 
 
 The database will be automatically opened, the last tab you were viewing will be selected, any filters used on the 'Browse Data' tab will be applied (and records refreshed to show these), SQL tabs will be reopened on the 'Execute SQL' tab, and any PRAGMA options will be set.
 
+## Automatically opening the last opened project
+You can configure DB Browser to open always the last opened project when starting the aplication  (version [v3.13.1](https://github.com/sqlitebrowser/sqlitebrowser/releases/tag/v3.13.1), issue [#3623](https://github.com/sqlitebrowser/sqlitebrowser/issues/3623)). Check "File | Recent Files | Automatically load the last opened DB file at startup".
+
 ## Saved Settings and Format
 The complete list of settings saved in a project file are the following (version 3.11):
 * The main database file and any attached database file.
