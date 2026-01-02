@@ -1,6 +1,8 @@
 In https://nightlies.sqlitebrowser.org/latest you can find the automatic nightly builds for DB Browser for SQLite, made
 from our latest `master` branch source code on GitHub. This means that these builds include the latest developments and bug fixes, not yet released. Nightly builds are usually stable, but from time to time new bugs might appear, which aren't in the stable versions.
 
+Our nightly builds are always versioned as x.y.99, being x.y the major and minor numbers of the latest released version. You can find the exact date and Git commit of the build in "Help > About".
+
 Windows
 =======
 
