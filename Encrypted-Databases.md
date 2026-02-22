@@ -2,6 +2,8 @@
 
 DB Browser for SQLite can be downloaded with SQLCipher support on Mac OSX and Windows, or if you compile it yourself you can get support on Linux. 
 
+On Windows, you are free to install SQLCipher during the .MSI setup by selecting the option or to choose between the portable standalone "**DB Browser for SQLite.exe**" and "**DB Browser for SQLCipher.exe**" in the same directory.
+
 You can get more information on SQLCipher from [https://www.zetetic.net/sqlcipher/](https://www.zetetic.net/sqlcipher/) or their GitHub repository at [https://github.com/sqlcipher/sqlcipher](https://github.com/sqlcipher/sqlcipher).
 
 # Encrypting
