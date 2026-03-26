@@ -23,7 +23,7 @@ bit more time consuming.  The official Qt instructions are here:
 
 Or you can cheat, and copy the options from the Homebrew formula:
 
-&nbsp; &nbsp; https://github.com/Homebrew/homebrew-core/blob/master/Formula/qt5.rb
+&nbsp; &nbsp; https://github.com/Homebrew/homebrew-core/blob/master/Formula/q/qt%405.rb
 
 If you copy the Homebrew formula options, make sure you replace the `-release` line
 with `-debug-and-release` so debugging information gets kept.
