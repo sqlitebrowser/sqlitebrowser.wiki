@@ -34,6 +34,14 @@ parallel.  This speeds up Qt compile time significantly.  6 threads are fine for
 quad core CPU, use more threads (or less) depending on how many cores you have in
 your system.
 
+## Qt Creator
+
+An easy way to install it is through Homebrew:
+
+```sh
+$ brew install --cask qt-creator
+```
+
 ## Build DB Browser for SQLite
 
 Follow the [steps for Ubuntu](https://github.com/sqlitebrowser/sqlitebrowser/wiki/Compiling-on-Ubuntu-16.04-with-Qt-Creator#build-db-browser-for-sqlite).
