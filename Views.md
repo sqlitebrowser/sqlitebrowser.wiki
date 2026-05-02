@@ -14,31 +14,28 @@ The primary advantage of a view is that it always shows live data.  When you que
 # Creating A View
 
 You can create a view from the 'Execute SQL' tab, either by entering a 'CREATE VIEW' SQL statement as above, or by entering the necessary 'SELECT' statements, and clicking the 'Save as View' button in the toolbar.  
-![]()  
-  
-![Save as View](https://snag.gy/gYAC5O.jpg)
+
+![Save as View](https://snipboard.io/gYAC5O.jpg)
 
 This doesn't save the actual results, but the SQL entered to obtain those results.  If you add additional records this will be shown in the view when it is re-queried.  
-![]()  
         
-![Save View](https://snag.gy/mU6u90.jpg)
+![Save View](https://snipboard.io/mU6u90.jpg)
 
 You will be asked to provide a name for the view.  This can be any descriptive name, but cannot be the same name as an existing view, table or index.  
-![]()  
-         
-![Database Structure](https://snag.gy/ujEcMl.jpg)
+
+![Database Structure](https://snipboard.io/ujEcMl.jpg)
 
 When saved, the view appears in the 'Database Structure' tab in the 'Views' section of the tree.
 
 # Querying A View
 
-![Select View](https://snag.gy/Y7QnqE.jpg)
+![Select View](https://snipboard.io/Y7QnqE.jpg)
 
 In the 'Browse Data' tab, select the required view.  The resultant data will be live, pulled from the necessary tables.
 
 # Amending Views
 
-![Copy Create Statement](https://snag.gy/JA97WY.jpg)
+![Copy Create Statement](https://snipboard.io/JA97WY.jpg)
 
 There is no GUI currently to amend a view.  However, you can copy the create statement by right-clicking on the view in the 'Database Structure' tab, copying that to the 'Execute SQL' tab, amending as required, and re-saving as a new view.
 
@@ -56,12 +53,10 @@ https://www.sqlite.org/lang_createtrigger.html#instead_of_trigger
 
 Once you have defined the "INSTEAD OF" triggers you have to indicate DB4S which field would be used as a unique field to identify the records being edited.
 
-![Unlocking View](https://snag.gy/3fHiN6.jpg)
+![Unlocking View](https://snipboard.io/3fHiN6.jpg)
 
 From the 'Browse Data' tab, and when browsing a view, right click on the column headings and select 'Unlock view editing'.  
-![]()  
          
-![Provide NAme](https://snag.gy/NPXWeG.jpg)
+![Provide NAme](https://snipboard.io/NPXWeG.jpg)
 
 You will be prompted to enter a unique column in the view to identify each row.  Depending on the table in which the field derives from, this may change if you plan to edit multiple fields in the view.
-
