@@ -6,17 +6,17 @@ Normally when you open a database (*.db, *.SQLite) file, DB4S shows you the firs
 
 Open a database as normal, and set the required filters, and open SQL tabs to display/set necessary records as required.  From the 'File' menu select 'Save Project'.
 
-![File | Save Project](https://snag.gy/FGx3gM.jpg)
+![File | Save Project](https://snipboard.io/FGx3gM.jpg)
 
 You will be prompted to save a *.sqbpro file.  A default filename will be the database name.  (The extension '.sqbpro' will be automatically suffixed.)
 
-![File | Save Project](https://snag.gy/ixfEwS.jpg)
+![File | Save Project](https://snipboard.io/ixfEwS.jpg)
 
 ## Loading A Project File
 
 Loading a project file automatically loads the database it is linked to, so you do not need to open a database and then open the project file.  Simply click on 'File' and select 'Open Project'.
 
-![File | Open Project](https://snag.gy/bn1WzU.jpg)
+![File | Open Project](https://snipboard.io/bn1WzU.jpg)
 
 The database will be automatically opened, the last tab you were viewing will be selected, any filters used on the 'Browse Data' tab will be applied (and records refreshed to show these), SQL tabs will be reopened on the 'Execute SQL' tab, and any PRAGMA options will be set.
 
