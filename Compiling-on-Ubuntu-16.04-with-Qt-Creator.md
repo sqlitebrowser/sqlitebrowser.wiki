@@ -79,7 +79,7 @@ A screen called "Configure Project" will appear.  There are three main checkboxe
 
 ![Qt Creator only enable the release build](https://github.com/sqlitebrowser/db4s-screenshots/raw/master/wiki/ubuntu_16.04/13_qt_creator_select_release_build.png)
 
-This drops you into the "Edit" layout, with no documents open.  Click the "Projects" tab on the left to switch to the projects layout so we can made further changes:
+This drops you into the "Edit" layout, with no documents open.  Click the "Projects" tab on the left to switch to the projects layout so we can make further changes:
 
 ![Qt Creator back on edit layout](https://github.com/sqlitebrowser/db4s-screenshots/raw/master/wiki/ubuntu_16.04/14_qt_creator_edit_layout.png)
 
