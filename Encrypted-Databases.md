@@ -49,11 +49,18 @@ This means the key you enter is used as-is to decrypt the database, so SQLCipher
 
 # Bypass the password prompt using a dotenv file
 
-You can make DB4S automatically open an encrypted database file by creating a file named `.env` right next to the database file, specifying the password and optional settings.
+You can make DB4S automatically open an encrypted database file by creating a
+file named `.db4s.env` (legacy `.env` file name is still supported for now, but
+only when present right next to the database file) next to the database file (by
+default), or in one of its parent directories (if the `Database` > `Search
+parent folders for .db4s.env SQLCipher passwords` option is enabled), specifying
+the password and optional settings.
 
 ---
 
-**Be aware that this means having the password in plaintext right next to the database! Use this optional feature at your own risk.**
+> [!CAUTION]
+> Be aware that this means having the password in plaintext right next to the
+> database! Use this optional feature at your own risk.
 
 ---
 
