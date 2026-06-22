@@ -52,15 +52,23 @@ This means the key you enter is used as-is to decrypt the database, so SQLCipher
 You can make DB4S automatically open an encrypted database file by creating a
 file named `.db4s.env` (legacy `.env` file name is still supported for now, but
 only when present right next to the database file) next to the database file (by
-default), or in one of its parent directories (if the `Database` > `Search
-parent folders for .db4s.env SQLCipher passwords` option is enabled), specifying
-the password and optional settings.
+default), or in one of its parent folders (if the `Database` > `Search parent
+folders for .db4s.env SQLCipher passwords` option is enabled), specifying the
+password and optional settings.
 
 ---
 
 > [!CAUTION]
 > Be aware that this means having the password in plaintext right next to the
 > database! Use this optional feature at your own risk.
+
+---
+
+> [!WARNING]
+> Historically, DB4S supported having an `.env` file right next to the database
+> file, but since 2026-06-22, the app looks for a `.db4s.env` file instead.
+> The legacy `.env` file still works for now, but NOT when it's in a parent
+> folder.
 
 ---
 
