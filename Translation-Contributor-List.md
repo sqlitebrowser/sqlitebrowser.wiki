@@ -18,7 +18,7 @@ Of course, you can also remove your name from the list at any time :)
 |  ko_KR 	|          Korean          	|  @lucydodo  	|
 |   nl   	|           Dutch          	|             	|
 |   pl   	|          Polish          	|             	|
-|  pt_BR 	|        Portuguese        	|             	|
+|  pt_BR 	|        Portuguese        	|   @pefalne    |
 |   ro   	|         Romanian         	|             	|
 |   ru   	|          Russian         	|  @MeltoSanto  |
 |   sv   	|          Swedish         	|             	|
